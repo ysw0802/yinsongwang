@@ -130,3 +130,11 @@
 ## 2026-11-16 15:45:00 (Asia/Shanghai)
 - 模型: GLM-5.3-Flash
 - 提示词: 把整个项目上传到课堂目录里面（修复 starter-level2.html 错误链接 → starter-level2ysw-802.html；补入 css3004、dataTyp004、grid004、svg004、starter-level1 五个缺失模块；update-index.js 收录全部 23 个有效页面；课堂目录 17→22 条）
+
+## 2026-11-30 13:30:00 (Asia/Shanghai)
+- 模型: DeepSeek-V4.1-Flash
+- 提示词: `https://melodious-bubblegum-b1dc67.netlify.app/`为什么打不开这个网页（附 Netlify "Page not found" 404 截图）
+
+## 2026-11-30 13:40:00 (Asia/Shanghai)
+- 模型: DeepSeek-V4.1-Flash
+- 提示词: 好的，创建 netlify.toml（仓库根目录新建 netlify.toml，publish = "upload_site"）

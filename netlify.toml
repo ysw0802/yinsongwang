@@ -1,0 +1,10 @@
+# netlify.toml
+# 作者：尹松旺  建立时间：2026-11-30  使用模型：DeepSeek-V4.1-Flash
+# 功能简介：告诉 Netlify 把 upload_site 子文件夹作为网站根目录发布，
+#           解决仓库根目录没有 index.html 导致整站 404（Page not found）的问题。
+
+[build]
+  # 纯静态站点，不需要构建命令
+  command = ""
+  # 关键：真正的首页 index.html 在 upload_site 里
+  publish = "upload_site"
